@@ -1,17 +1,14 @@
 {
-  "name": "backend",
+  "name": "tourist-cyber-backend",
   "version": "1.0.0",
-  "description": "",
+  "description": "Backend for Tourist Cyber Safety",
   "main": "app.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node app.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "dependencies": {
     "cors": "^2.8.5",
-    "express": "^5.1.0",
-    "sqlite3": "^5.1.7"
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6"
   }
 }
